@@ -1,0 +1,9 @@
+.container {
+  padding: 0 16px;
+
+  @media (min-width: 1119px) {
+    padding: 0 32px;
+    background-color: #f8f8f8;
+    min-width: 1056px;
+  }
+}

@@ -1,0 +1,44 @@
+@use "./css/fonts.scss";
+//@use "./css/normalize";
+//@use "normalize.css" as *;
+//@use "~normalize.css/normalize.css" as *;
+//@use "normalize.css/normalize.css" as *;
+ @use "../../node_modules/normalize.css/normalize.css" as *;
+
+@use "./css/base.scss";
+
+@use "./css/container.scss";
+
+@use "./css/section.scss";
+//
+@use "./css/nav.scss";
+
+@use "./css/header.scss";
+
+//@use "./css/breadcrumbs.scss";
+
+@use "./css/text-media.scss";
+
+@use "./css/read-more.scss";
+
+@use "./css/title.scss";
+
+@use "./css/btn.scss";
+
+@use "./css/list.scss";
+
+@use "./css/mobile-menu.scss";
+
+@use "./css/brands.scss";
+
+@use "./css/swiper.scss";
+
+@use "./css/card.scss";
+
+@use "./css/repairs.scss";
+
+@use "./css/prices.scss";
+
+@use "./css/footer.scss";
+
+@use "./css/feedback.scss";
