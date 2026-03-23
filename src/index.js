@@ -55,16 +55,14 @@ const sections = document.querySelectorAll('.brands');
 
 const enableSwipers = function() {
     const containers = document.querySelectorAll('.swiper');
-    console.log(containers)
-
     containers.forEach(container => {
-        const instance = new Swiper('.swiper', {
+        const instance = new Swiper(container, {
             modules: [Pagination],
             spaceBetween: 16,
             slidesPerView: 'auto',
             initialSlide: 0,
             pagination: {
-                el: '.swiper-pagination',
+                el: container.querySelector('.swiper-pagination'),
                 clickable: true,
             },
             on: {

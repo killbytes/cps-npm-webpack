@@ -21,7 +21,8 @@ body {
 
 #app:has(.feedback_open) {
     & > *:not(.feedback) {
-        filter: blur(5px);
+        opacity: 0.1;
+        //filter: blur(5px);
         pointer-events: none;
         transition: 0.5s;
     }
